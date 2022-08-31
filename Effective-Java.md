@@ -3,7 +3,7 @@
 * Enhance code readability. like valueOf is better than calling new. if multiple constructors then it bring more value where each static method can be named appropriately to represent what it the object returned
 * Provide an opportunity to implement logic for returning the cached object, or prepopulated object. once case is immutable class returning same object or create a new object with different values. Like collection has many methods that can make a immutable List to Immutable.
 
-* Code to interface. Below example static method return  one type of subtype of enum. Client call is 
+* Enable Code to interface or subtypes. Below example static method return  one type of subtype of enum. Client call is 
 ` Set<ElementModifier> modifiers = EnumSet.noneOf(ElementModifier.class);` Where as below is the implementation
 `public static <E extends Enum<E>> EnumSet<E> noneOf(Class<E> elementType) {
         Enum<?>[] universe = getUniverse(elementType);
@@ -16,7 +16,9 @@
             return new JumboEnumSet<>(elementType, universe);
     }`
 
+* Note : if class need to be inherited where super constuctors need to be called to create object then static method approach may not work. Also document well you different ways to creating object in main java doc, to make user aware of possible ways.
 
+## Encourage composition over inheritance
 
 
 
