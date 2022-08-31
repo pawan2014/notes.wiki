@@ -58,6 +58,6 @@ all classes should be immutable unless there is a dare need for a mutable
 no method to make the state change
 final class, all fields private and final 
 if class is passed a mutable object, then make defensive copies before it is stored internally
-
+if entire class not possible to be mutable then reduce as much as mutability as possible
 
 
