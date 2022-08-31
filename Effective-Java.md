@@ -1,1 +1,2 @@
-#Object creation
+# Object creation
+## static factory method
