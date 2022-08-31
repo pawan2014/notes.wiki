@@ -45,6 +45,19 @@ you cannot change the state of an immutable object once created. in case you wan
 
 
 
+## try with resource
+resources that are AutoCloseable should be wrapped with try(resource){}
+
+## Always override hascode if you override equals
+## Minimizes accessibility of classes and members
+Make class least accessible as possible.
+No public static final array field ever
+
+## Immutable classes
+all classes should be immutable unless there is a dare need for a mutable
+no method to make the state change
+final class, all fields private and final 
+if class is passed a mutable object, then make defensive copies before it is stored internally
 
 
 
