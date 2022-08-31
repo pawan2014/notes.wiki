@@ -32,6 +32,18 @@ Person.builder()
 .job("Unchained Reaction")
 .build();
 `
+** Don't create string with new keyword
+use the below method to create string rather than using new constructor
+`String s = "Hello World "; `
+object will be reused by any other code running in the same virtual machine that happens to contain the same string literal. this concept can be applied to scenarios like creating Pattern object for regex where creating same object multiple times is not performant. rather create once and cache it.
+
+** Look out for cases where primitives can be used instead of to boxed primitives
+Like use of Long object in a loop to sum and finally return a long
+
+** Defensive Copying
+you cannot change the state of an immutable object once created. in case you want to make a change then make a copy of same where these two objects don't point to shared object. Do deep cloning 
+
+
 
 
 
