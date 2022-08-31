@@ -16,9 +16,22 @@
             return new JumboEnumSet<>(elementType, universe);
     }`
 
+* some keyworks to use from, of, valueOf, getInstance, newType like newBufferReader
 * Note : if class need to be inherited where super constuctors need to be called to create object then static method approach may not work. Also document well you different ways to creating object in main java doc, to make user aware of possible ways.
+* if there are many options paramater while creating a new object then better use Builder Pattern (Lombok)
+
 
 ## Encourage composition over inheritance
+## Use Builder Pattern , when there are many optional constructor values
+use lombok builder pattern for creating object by changing method calls
+`
+Person.builder()
+.name("Adam Savage")
+.city("San Francisco")
+.job("Mythbusters")
+.job("Unchained Reaction")
+.build();
+`
 
 
 
