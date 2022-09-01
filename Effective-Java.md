@@ -22,6 +22,9 @@
 
 
 ## Encourage composition over inheritance
+if a subclass really is a subtytpe of superclass(is a relationship) then only apply inheritance else maintain the has a relationship 
+by putting a private instance
+
 ## Use Builder Pattern , when there are many optional constructor values
 use lombok builder pattern for creating object by changing method calls
 `
