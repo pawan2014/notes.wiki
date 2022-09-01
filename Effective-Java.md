@@ -24,6 +24,25 @@
 ## Encourage composition over inheritance
 if a subclass really is a subtytpe of superclass(is a relationship) then only apply inheritance else maintain the has a relationship 
 by putting a private instance
+Constructors must not invoke overridable methods,But Safe to invoke private methods, final methods, and static methods,
+none of which are overridable, from a constructor.
+
+## Interfaces over abstract classes
+Allow Mixin - where some extra behavior is added to it primary behavior. Like Comparable interface
+
+
+## Use interfaces only to define types
+no more constant interface , poor use
+
+## Where to define constant 
+As close to the class or package to which it is tied to. add to same class or interface
+As Enum in Enum 
+or Define in noninstantiable utility classes
+
+## TAG Classes
+a class which can exhibit either one of the intended behavior by tagging.
+refactor by extracting out the core functionality into a abstract class and the extending into implementation classes
+
 
 ## Use Builder Pattern , when there are many optional constructor values
 use lombok builder pattern for creating object by changing method calls
