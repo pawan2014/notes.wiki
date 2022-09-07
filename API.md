@@ -3,9 +3,13 @@
 ### API Consumption
 Request per min - Measure application throughput
 
+### Response Time
+a slow service will  take more time to respond and result in slow user experience
+
 ### Latency - Response Time
 Average and max latency. higher latency need investigating on identify service which may contribute to overall latency
 is it possible to get separate report the network latency and the API response time ?
+pinging an endpoint or calling a health-check endpoint - best way to receive an accurate latency estimate
 
 ### Error Rate
 How many error you see per min/sec. what kind of error status are most reported.
