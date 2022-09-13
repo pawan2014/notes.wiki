@@ -68,6 +68,12 @@ Should not be grater in size than 8 KB in headers.
 It never act on behalf of user rather on its own
 Service accounts or service to service 
 
+while sending the request from CURL to get the token, send the below
+grant_type=client_credentials
+client_id=
+client_secret
+scope=
+
 ### Resource owner password - for legacy apps
 
 ## End Point
