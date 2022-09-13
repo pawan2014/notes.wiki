@@ -61,16 +61,20 @@ Should not be grater in size than 8 KB in headers.
 
 
 ## Grant Types
-Authorization code - used with backend application
-implicit or Authorization code with PKCE - mobile apps
-client credentials - service accounts or service to service 
-resource owner password - for legacy apps
+### Authorization code - used with backend application
+### Implicit or Authorization code with PKCE - mobile apps
+
+### Client credentials
+It never act on behalf of user rather on its own
+Service accounts or service to service 
+
+### Resource owner password - for legacy apps
 
 ## End Point
 RFC 6479
 /authorize - used for user facing, getting consent
 /token - retrieve token
 
- 
+
 
 
