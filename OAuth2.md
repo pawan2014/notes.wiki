@@ -10,5 +10,13 @@ Room key - access token
 Room - resource
 
 Hotel check-in - you present the Driving Lic or any other form of ID to front desk for establishing identity. you are then given the room key which tells what room access you have, which floor you can access, what other amenities you can access in hotel
+Room key - has embedder information for the room to which you will have and have a time validity. You key personal information is never shared or stored in the room key. hence you are not at risk of PI information being leaked. Room key if lost can be invalidated, so that no unauthorized access can take place.
 
-Room key - has embedder information for the room to which you will ahve and have a time validity 
+## Open ID
+is a extension to oAuth2 putting structure to user profile information. It has a strictly define structured JWT. it extend OAuth2. it provide user info endpoints and used mostly with Authorization Grant type
+
+
+
+ 
+
+
