@@ -38,6 +38,19 @@ Should be used over  used over an HTTPS connection
 Token endpoint is where apps make a request to get an access token for a user
 
 refresh token
+### JWT (JSON Web Token)
+JSON Web Token (JWT) is an open standard ([RFC 7519](https://tools.ietf.org/html/rfc7519)) that defines a compact and self-contained way for securely transmitting information between parties as a JSON object
+
+JWTs can be signed using a secret (with the HMAC algorithm) or a public/private key pair
+
+JSON Web Tokens used for Authorization and Information Exchange. SSO uses JWT
+
+Header ,  Payload , Signature seprated with dot
+Header tells about type JWT, and the signing algorithm being used, such as HMAC SHA256 or RSA.
+Payload contains the claim. those can be registered, public, and private claims. common fields are iss (issuer), exp (expiration time), sub (subject), aud
+Signature is encoded header, the encoded payload, a secret, the algorithm specified in the header, and sign that.  signature is used to verify the message wasn't changed along the way, and, in the case of tokens signed with a private key, it can also verify that the sender of the JWT is who it says it is
+
+
 
 ## Grant Types
 Authorization code - used with backend application
