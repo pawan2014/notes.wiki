@@ -19,7 +19,11 @@ Example, when 3rd party websites let you login using google or facebook. you are
 
 ## Scopes
 it is a permission you have on a resource.
-access token hold the list of scopes
+Scope is a mechanism in OAuth 2.0 to limit an application's access to a user's account. An application can request one or more scopes, this information is then presented to the user in the consent screen, and the access token issued to the application will be limited to the scopes granted
+Users need to be able to understand what level of access they are granting to the application, and this will be presented to the user in some sort of list. When presented to the user, they need to actually understand what is going on and not get overwhelmed with information. 
+Read vs write access 
+Define scope to Selectively Enabling Access by Functionality, like google offers set of scopes for their various services
+Scope can also be define demographics
 
 ## token
 refresh token
