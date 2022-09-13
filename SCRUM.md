@@ -22,9 +22,22 @@ Select items to be picked, define sprint goal
 How work will be done, define task, should take less than 1 days
 
 Output
+Sprint Backlog which consist of below items
 1. Sprint Goal
 2. Backlog items for Sprint
 3. Sprint Plan
+
+## Daily Scrum
+* What I did meet the sprint goal
+* what i will do today
+* what impediments i have that are blocking to meet the sprint goal
+
+## Product backlog Refinement
+* ongoing process to put more details into the existing items or add new items. iterative process, progressive elaboration
+* meet in mid of sprint not early or late during sprint execution
+
+PO present the stories for next sprint, ask question.
+item ready for sprint - proper size, dependencies identified, story is sized, acceptance criteria is defined 
 
 
 
