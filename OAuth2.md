@@ -30,6 +30,10 @@ implicit or Authorization code with PKCE - mobile apps
 client credentials - service accounts or service to service 
 resource owner password - for legacy apps
 
+## End Point
+RFC 6479
+/authorize - used for user facing, getting consent
+/token - retrieve token
 
  
 
