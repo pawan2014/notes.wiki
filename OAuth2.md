@@ -17,6 +17,18 @@ is a extension to oAuth2 putting structure to user profile information. It has a
 
 Example, when 3rd party websites let you login using google or facebook. you are giving permission to google to let share your profile information to this 3rd party app.
 
+## Scopes
+it is a permission you have on a resource.
+access token hold the list of scopes
+
+## token
+refresh token
+
+## Grant Types
+Authorization code - used with backend application
+implicit or Authorization code with PKCE - mobile apps
+client credentials - service accounts or service to service 
+resource owner password - for legacy apps
 
 
  
