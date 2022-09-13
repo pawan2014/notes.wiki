@@ -1,4 +1,9 @@
-## Sprint Phases
+## What ?
+* Transparency
+* Inspection
+* Collaboration
+
+## SCRUM Phases
 * Sprint Planning
 * Daily Scrum
 * Sprint Review
