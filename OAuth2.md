@@ -46,9 +46,17 @@ JWTs can be signed using a secret (with the HMAC algorithm) or a public/private 
 JSON Web Tokens used for Authorization and Information Exchange. SSO uses JWT
 
 Header ,  Payload , Signature seprated with dot
+
 Header tells about type JWT, and the signing algorithm being used, such as HMAC SHA256 or RSA.
+
 Payload contains the claim. those can be registered, public, and private claims. common fields are iss (issuer), exp (expiration time), sub (subject), aud
+
 Signature is encoded header, the encoded payload, a secret, the algorithm specified in the header, and sign that.  signature is used to verify the message wasn't changed along the way, and, in the case of tokens signed with a private key, it can also verify that the sender of the JWT is who it says it is
+
+Whenever the user wants to access a protected route or resource, the user agent should send the JWT, typically in the Authorization header using the Bearer schema
+`Authorization: Bearer <token>`
+Authorization header, and if it's present, the user will be allowed to access protected resources
+Should not be grater in size than 8 KB in headers.
 
 
 
