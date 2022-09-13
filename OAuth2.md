@@ -26,6 +26,17 @@ Define scope to Selectively Enabling Access by Functionality, like google offers
 Scope can also be define demographics
 
 ## token
+Access tokens are time bounded access keys which allows a 3rd party applications to make API requests on behalf of a you.
+
+It represents the authorization of a specific application to access specific parts of a user’s data.
+
+No define format, hence application never tries to understand what token represet, rather the resource server need to know what inside and say yes  or no to the access request
+Access tokens must be kept confidential in transit and in storage. only application , the authorization server, and resource server should have access to token
+
+Should be used over  used over an HTTPS connection
+
+Token endpoint is where apps make a request to get an access token for a user
+
 refresh token
 
 ## Grant Types
