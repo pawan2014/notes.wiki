@@ -1,4 +1,4 @@
-## ?
+## Sprint Phases
 * Sprint Planning
 * Daily Scrum
 * Sprint Review
