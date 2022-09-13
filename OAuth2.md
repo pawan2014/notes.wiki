@@ -15,6 +15,8 @@ Room key - has embedder information for the room to which you will have and have
 ## Open ID
 is a extension to oAuth2 putting structure to user profile information. It has a strictly define structured JWT. it extend OAuth2. it provide user info endpoints and used mostly with Authorization Grant type
 
+Example, when 3rd party websites let you login using google or facebook. you are giving permission to google to let share your profile information to this 3rd party app.
+
 
 
  
