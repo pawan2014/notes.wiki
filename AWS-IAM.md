@@ -45,7 +45,9 @@ there are default amazon provided polices
 * A user by defeul has no access to do anything, hence when created need to assign to a group or assign a policy
 * Access key ID and secret access key are not same as username password. These key are used for programatic access to the AWS console
 
-
+## Role
+IAM Roles manage who has access to your AWS resources, whereas IAM policies control their permissions.
+A Role with no Policy attached to it won’t have to access any AWS resources.
 
 
 
