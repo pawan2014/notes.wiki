@@ -1,0 +1,1 @@
+IAM stands for Identify access management. By default when you first get the account it is with one default which has full permission. hence it is important to protect that account by enabling the multifactor authentication.
