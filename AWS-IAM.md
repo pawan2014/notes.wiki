@@ -20,6 +20,10 @@ Statement:[
 ]
 }`
 
+* Allow action of everything on every resource, to whomever this policy is attached.
+* Polices can be assigned to groups, users and roles. generally you will assign a policy to group and add user to group so that user inherit those permission
+
+
 ### Identity-based policies
 Attach managed and inline policies to IAM identities
 
