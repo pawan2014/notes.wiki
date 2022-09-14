@@ -9,16 +9,16 @@ IAM stands for Identify and access management. By default when you first get the
 * It define permissions for an action 
 
 Example
-```{
-version : 2020202,
-Statement:[
-       {
-         Effect : Allow
-         Action : *
-         Resource: *
-       }
-]
-}```
+`{`
+`version : 2020202,`
+`Statement:[`
+       `{`
+         `Effect : Allow`
+         `Action : *`
+         `Resource: *`
+       `}`
+`]`
+`}`
 
 ### Identity-based policies
 Attach managed and inline policies to IAM identities
