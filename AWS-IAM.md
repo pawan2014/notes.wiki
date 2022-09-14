@@ -8,7 +8,7 @@ IAM stands for Identify and access management. By default when you first get the
 * Stored as JSON documents
 * It define permissions for an action 
 
-Example
+
 `{
 version : 2020202,
 Statement:[
