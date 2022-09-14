@@ -49,5 +49,8 @@ there are default amazon provided polices
 IAM Roles manage who has access to your AWS resources, whereas IAM policies control their permissions.
 A Role with no Policy attached to it won’t have to access any AWS resources.
 
-
-
+## Principal
+can be a IAM User, root user, application or a IAM User with a Role
+Principal interact with AWS resources 
+User Principal is a User, Group or Roles
+Performa a specific Duty using the Role
