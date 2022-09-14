@@ -39,5 +39,12 @@ Sprint Backlog which consist of below items
 PO present the stories for next sprint, ask question.
 item ready for sprint - proper size, dependencies identified, story is sized, acceptance criteria is defined 
 
-
+## Sprint Review
+* inspect and adapt event for team and stake holder
+* help in end of sprint
+* during afternoon last day of sprint
+* PO gives overview of sprint goal and PBI involved
+* Dev team show product increment and answer questions.
+* PO share the product backlog and next set of PBI, open discussion, capture feedback(internal or external)
+* upto 2 hours
 
