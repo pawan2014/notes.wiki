@@ -121,7 +121,26 @@ return str.toUpperCase(Locale.US);
 
 Use lambda for abstraction which help to remove code duplicate. these are the situation when there are two functions which do the same thing mostly with some difference. abstract out that difference in a lambda and keep rest of the code common
 
-`test`
+`private int doFoo() {
+lots of code
+logic specific to method1
+lots of code
+}
+private int doBar() {
+lots of code
+logic specific to method2
+lots of code
+}
+
+// Can be 
+private int doFoo() {
+return doFooBar( lambdaOfFooSpecificLogic );
+}
+private int doFooBar(Function<A, B> fn) {
+// lots of code
+result = fn.apply(arg)
+// lots of code
+}`
 
 Java SE 8 adds many new functional interfaces
 * Function<T, R>
