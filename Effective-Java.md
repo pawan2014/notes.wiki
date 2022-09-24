@@ -119,6 +119,7 @@ return str.toUpperCase(Locale.US);
 }
 
 Use lambda for abstraction which help to remove code duplicate. these are the situation when there are two functions which do the same thing mostly with some difference. abstract out that difference in a lambda and keep rest of the code common
+
 `
 private int doFoo() {
 // lots of code
@@ -140,7 +141,6 @@ private int doFooBar(Function<A, B> fn) {
 result = fn.apply(arg)
 // lots of code
 }
-
 `
 
 
