@@ -180,5 +180,33 @@ Foo foo = findFoo(key).orElse(Foo.DEFAULT);
 // or
 Foo foo = findFoo(key).orElseThrow(RuntimeException::new);
 `
+Variable of type Optional must never be null
+Prefer "functional" methods like 'orElse()' than using 'isPresent()' , feature misuse
+Use Optional , instead of null on public return types
+
+`List<Trade> trades = loadTrades();
+Predicate<Trade> activePredicate = t -> t.isActive();
+Function<Trade, Money> valueFn = t -> presentValue(t);
+List<Money> valued =
+trades.stream()
+.filter(activePredicate)
+.map(valueFn)
+.collect(Collectors.toList());`
+
+## Interface
+Now have super-powers by 
+* Default methods, * normal method, but on an interface
+* Static methods, ○ normal static method, but on an interface
+
+New way of using Interface 
+* Instead of factory class, use static method on interface
+* Instead of abstract class, use interface with defaults
+* Use modifiers in interfaces Much clearer now there are different types of method
+`public interface Foo {
+public static of(String key) { … }
+public abstract getKey();
+public default isActive() { … }
+}`
+
 
 
