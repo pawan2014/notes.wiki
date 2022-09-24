@@ -155,5 +155,30 @@ public Foo<R> apply(Function<T, R> fn);
 public Foo<T> apply(UnaryOperator<T> fn);
 }`
 
+Prefer
+`// prefer
+public class Foo<T> {
+public Foo<R> applyFunction(Function<T, R> fn);
+public Foo<T> applyOperator(UnaryOperator<T> fn);
+}`
+
+
+Prefer to have functional interface last when method takes mixture of FI and non-FI
+`// prefer
+public Foo parse(Locale locale, Function<Locale,Foo> fn);`
+
+## Optional  
+
+Simple concept - two states 
+* present, with a value - Optional.of(foo)
+* empty - Optional.empty()
+
+`// library, returns null if not found
+public Optional<Foo> findFoo(String key) { … }
+// application code
+Foo foo = findFoo(key).orElse(Foo.DEFAULT);
+// or
+Foo foo = findFoo(key).orElseThrow(RuntimeException::new);
+`
 
 
