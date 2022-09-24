@@ -82,4 +82,65 @@ final class, all fields private and final
 if class is passed a mutable object, then make defensive copies before it is stored internally
 if entire class not possible to be mutable then reduce as much as mutability as possible
 
+## Lambda
+Block of code that is assigned to a functional interface
+` people.sort((p1, p2) -> p1.name.compareTo(p2.name)); `
+
+Only specify the types when compiler needs it.
+`
+// prefer
+(p1, p2) -> p1.name.compareTo(p2.name);
+// avoid
+(Person p1, Person p2) -> p1.name.compareTo(p2.name);
+`
+Do not use parameter brackets when optional
+`
+// prefer
+str -> str.toUpperCase(Locale.US);
+// avoid
+(str) -> str.toUpperCase(Locale.US);
+`
+
+Do not declare local variables as 'final'. The local variables that a lambda expression may use are known as "effectively final". An effectively final variable is one whose value does not change after it is first assigned. There is no need to explicitly declare such a variable as final.
+`
+public UnaryOperator<String> upperCaser(Locale locale) {
+return str -> str.toUpperCase(locale);
+}`
+
+Prefer expression lambdas over block lambdas.Use a separate method if necessary
+`
+// prefer
+str -> str.toUpperCase(Locale.US);
+// use with care
+str -> {
+return str.toUpperCase(Locale.US);
+}
+
+Use lambda for abstraction which help to remove code duplicate. these are the situation when there are two functions which do the same thing mostly with some difference. abstract out that difference in a lambda and keep rest of the code common
+`
+private int doFoo() {
+// lots of code
+// logic specific to method1
+// lots of code
+}
+private int doBar() {
+// lots of code
+// logic specific to method2
+// lots of code
+}
+
+// Can be 
+private int doFoo() {
+return doFooBar( lambdaOfFooSpecificLogic );
+}
+private int doFooBar(Function<A, B> fn) {
+// lots of code
+result = fn.apply(arg)
+// lots of code
+}
+
+`
+
+
+
 
