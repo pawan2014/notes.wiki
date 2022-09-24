@@ -93,10 +93,12 @@ Only specify the types when compiler needs it.
 // avoid
 (Person p1, Person p2) -> p1.name.compareTo(p2.name);
 `
+
 Do not use parameter brackets when optional
 `
 // prefer
 str -> str.toUpperCase(Locale.US);
+
 // avoid
 (str) -> str.toUpperCase(Locale.US);
 `
