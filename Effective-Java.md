@@ -148,5 +148,12 @@ Java SE 8 adds many new functional interfaces
 * Supplier<T>
 * Consumer<T>
 
+Avoid method overloads
+`// avoid
+public class Foo<T> {
+public Foo<R> apply(Function<T, R> fn);
+public Foo<T> apply(UnaryOperator<T> fn);
+}`
+
 
 
