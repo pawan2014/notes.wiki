@@ -143,7 +143,11 @@ result = fn.apply(arg)
 // lots of code
 }
 `
-
+Java SE 8 adds many new functional interfaces
+* Function<T, R>
+* Predicate<T>
+* Supplier<T>
+* Consumer<T>
 
 
 
