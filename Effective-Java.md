@@ -122,14 +122,14 @@ return str.toUpperCase(Locale.US);
 Use lambda for abstraction which help to remove code duplicate. these are the situation when there are two functions which do the same thing mostly with some difference. abstract out that difference in a lambda and keep rest of the code common
 
 `private int doFoo() {
-// lots of code
-// logic specific to method1
-// lots of code
+lots of code
+logic specific to method1
+lots of code
 }
 private int doBar() {
-// lots of code
-// logic specific to method2
-// lots of code
+lots of code
+logic specific to method2
+lots of code
 }
 
 // Can be 
