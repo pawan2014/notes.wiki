@@ -82,5 +82,23 @@ RFC 6479
 /token - retrieve token
 
 
+# Okta
+
+## API Management
+API Access Management allows you to build custom authorization servers in Okta, which can be used to protect your own API endpoints
 
 
+## Type 1 - Org authorization server
+built-in authorization server
+base URL is like https://${yourOktaOrg}
+
+Per OKTA Pages
+You use the Org Authorization Server to perform SSO with Okta for your OpenID Connect apps or to get an access token for the Okta APIs. You can't customize this authorization server with regards to audience, claims, policies, or scopes. Additionally, the resulting access token's issuer is https://${yourOktaOrg}, which indicates that only Okta can consume or validate it. The access token can't be used or validated by your own applications.
+
+Org Authorization Server discovery endpoints
+OpenID: https://${yourOktaOrg}/.well-known/openid-configuration
+OAuth: https://${yourOktaOrg}/.well-known/oauth-authorization-server
+
+## Type 2 - Custom authorization server
+create and apply authorization policies to secure your APIs. An access token that is minted by a custom authorization server is consumed by your APIs.
+you can define your own custom OAuth 2.0 [scopes](https://developer.okta.com/docs/guides/customize-authz-server/main/#create-scopes), [claims](https://developer.okta.com/docs/guides/customize-authz-server/main/#create-claims), and [access policies](https://developer.okta.com/docs/guides/customize-authz-server/main/#create-access-policies) to support authorization for your APIs.
