@@ -154,7 +154,13 @@ JSON Web Token (JWT)
       signed or MACed and/or encrypted.
 
    JWT Claims Set
-      A JSON object that contains the claims conveyed by the JWT.
+      A JSON object that contains the claims conveyed by the JWT. The JWT Claims Set represents a JSON object whose members are the claims conveyed by the JWT. There are three classes of JWT Claim Names: Registered Claim Names,
+   Public Claim Names, and Private Claim Names.
+ 
+Registered Claim Names : 
+1. "iss" (Issuer) Claim "  The "iss" (issuer) claim identifies the principal that issued the JWT. 
+2. The "sub" (subject) claim identifies the principal that is the subject of the JWT.  The claims in a JWT are normally statements about the subject.
+3. The "aud" (audience) claim identifies the recipients that the JWT is intended for.  Each principal intended to process the JWT MUST identify itself with a value in the audience claim.
 
    Claim
       A piece of information asserted about a subject.  A claim is
