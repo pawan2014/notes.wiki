@@ -102,3 +102,34 @@ OAuth: https://${yourOktaOrg}/.well-known/oauth-authorization-server
 ## Type 2 - Custom authorization server
 create and apply authorization policies to secure your APIs. An access token that is minted by a custom authorization server is consumed by your APIs.
 you can define your own custom OAuth 2.0 [scopes](https://developer.okta.com/docs/guides/customize-authz-server/main/#create-scopes), [claims](https://developer.okta.com/docs/guides/customize-authz-server/main/#create-claims), and [access policies](https://developer.okta.com/docs/guides/customize-authz-server/main/#create-access-policies) to support authorization for your APIs.
+
+pre-configured custom authorization server called default.You can't delete the default custom authorization server. but you can disable it
+
+Use default as the authorization server ID:
+https://${yourOktaDomian}/api/v1/authorizationServers/default
+
+For custom authorization servers that you create yourself, the ${authorizationServerId} is a random ID such as aus9o8wzkhckw9TLa0h7z.
+https://${yourOktaDomain}/api/v1/authorizationServers/${authorizationServerId}
+
+**Custom authorization server discovery endpoints**
+The OpenID and OAuth discovery endpoints for a custom authorization server are:
+
+OpenID: https://${yourOktaDomain}/oauth2/${authorizationServerId}/.well-known/openid-configuration
+OAuth: https://${yourOktaDomain}/oauth2/${authorizationServerId}/.well-known/oauth-authorization-server
+
+The OpenID and OAuth discovery endpoints for the default custom authorization server are:
+
+OpenID: https://${yourOktaDomain}/oauth2/default/.well-known/openid-configuration
+OAuth: https://${yourOktaDomain}/oauth2/default/.well-known/oauth-authorization-server
+
+
+https://developer.okta.com/docs/concepts/auth-servers/
+
+**What is an authorization server?**
+defines your security boundary, for example “staging” or “production.”
+define your own OAuth scopes, claims, and access policies.
+apps and your APIs to anchor to a central authorization point
+
+Each authorization server has a unique [issuer URI](https://tools.ietf.org/html/rfc7519#section-4.1.1) and its own signing key for tokens in order to keep proper boundary between security domains.
+
+Authorization server also acts as an [OpenID Connect Provider](http://openid.net/connect/), which means you can request [ID tokens](http://openid.net/specs/openid-connect-core-1_0.html#IDToken) in addition to [access tokens](https://tools.ietf.org/html/rfc6749#section-1.4) from the authorization server endpoints.
