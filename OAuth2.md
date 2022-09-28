@@ -140,6 +140,13 @@ To manage authorization between clients and Okta,
 Identify the scopes and claims in your client app and register it with Okta.
 Create one or more authorization servers and define the scopes and claims to match those expected by your app.
 
+1. Create the Authorization Server
+1. Create Scopes
+1. Create Claims
+1. Create Access Policies
+1. Create Rules for Each Access Policy
+
+
 ## Definitions
 JSON Web Token (JWT)
       A string representing a set of claims as a JSON object that is
