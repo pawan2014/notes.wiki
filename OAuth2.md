@@ -133,3 +133,39 @@ apps and your APIs to anchor to a central authorization point
 Each authorization server has a unique [issuer URI](https://tools.ietf.org/html/rfc7519#section-4.1.1) and its own signing key for tokens in order to keep proper boundary between security domains.
 
 Authorization server also acts as an [OpenID Connect Provider](http://openid.net/connect/), which means you can request [ID tokens](http://openid.net/specs/openid-connect-core-1_0.html#IDToken) in addition to [access tokens](https://tools.ietf.org/html/rfc6749#section-1.4) from the authorization server endpoints.
+
+[How do I set up an authorization server?](https://help.okta.com/oie/en-us/Content/Topics/Security/API_Access.htm?cshid=API_Access#)
+To manage authorization between clients and Okta,
+
+Identify the scopes and claims in your client app and register it with Okta.
+Create one or more authorization servers and define the scopes and claims to match those expected by your app.
+
+## Definitions
+JSON Web Token (JWT)
+      A string representing a set of claims as a JSON object that is
+      encoded in a JWS or JWE, enabling the claims to be digitally
+      signed or MACed and/or encrypted.
+
+   JWT Claims Set
+      A JSON object that contains the claims conveyed by the JWT.
+
+   Claim
+      A piece of information asserted about a subject.  A claim is
+      represented as a name/value pair consisting of a Claim Name and a
+      Claim Value.
+
+   Claim Name
+      The name portion of a claim representation.  A Claim Name is
+      always a string.
+
+   Claim Value
+      The value portion of a claim representation.  A Claim Value can be
+      any JSON value.
+
+   Nested JWT
+      A JWT in which nested signing and/or encryption are employed.  In
+      Nested JWTs, a JWT is used as the payload or plaintext value of an
+      enclosing JWS or JWE structure, respectively.
+
+https://www.rfc-editor.org/rfc/rfc7519#section-4.1.1
+https://openid.net/connect/
