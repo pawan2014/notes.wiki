@@ -141,11 +141,33 @@ Identify the scopes and claims in your client app and register it with Okta.
 Create one or more authorization servers and define the scopes and claims to match those expected by your app.
 
 1. Create the Authorization Server
-1. Create Scopes
-1. Create Claims
-1. Create Access Policies
-1. Create Rules for Each Access Policy
+Name, Audience , URI for the OAuth resource that consumes the Access Tokens
+Issuer 
+If you enabled and defined a [custom URL domain](https://help.okta.com/oie/en-us/Content/Topics/Settings/settings-configure-custom-URL.htm), the Issuer field defaults to the custom URL and appears in the format Custom URL (https://id.example.com).
+Dynamic, which allows either the organizational or custom domain to be used, depending on the request domain.
 
+1. Create Scopes
+[Scopes](http://developer.okta.com/docs/api/resources/oauth2.html) represent high-level operations that can be performed on your API endpoints. These are coded into applications, which then ask for them from the authorization server, and the access policy decides which ones to grant and which ones to deny
+
+User Consent to require user consent for this scope.
+
+Select Default scope if you want to allow Okta to grant authorization requests to apps that do not specify scopes on an authorization request. If the client omits the scope parameter in an authorization request, Okta returns all default scopes in the Access Token that are permitted by the access policy rule.
+
+
+1. Create Claims
+statements about the subject or another subject, for example name, role, or email address.
+Include in token type if you need ID Token claims
+Name, Include in token type ,Value type:claim by a group filter or by an Expression,Include in: Specify whether the claim is valid for any scope, or select the scopes for which it is valid.
+
+1. Create Access Policies
+for a  authorization server assign the policy
+
+1. Create Rules for Each Access Policy Assign to All clients, or select The following clients: and enter the name of the clients covered by this access policy.
+Rules control the mapping of client, user, and custom scope. For example, you can specify a rule for an access policy so that if the user is assigned to a client, then custom scope Scope1 is valid.
+
+IF Grant type is – Select whether the client is acting on behalf of itself or on behalf of a user. You can select both. If the client is acting on behalf of a user, select any or all of the methods.
+AND User is – This option only appears if you checked Client acting on behalf of a user above. You can choose Any user assigned to the app, or define the users further.
+AND Scopes requested – Choose the scopes (any scopes, or a list that you specify) that are granted if the user meets any of the conditions.
 
 ## Definitions
 JSON Web Token (JWT)
@@ -166,6 +188,7 @@ Registered Claim Names :
       A piece of information asserted about a subject.  A claim is
       represented as a name/value pair consisting of a Claim Name and a
       Claim Value.
+Tokens contain [claims](http://developer.okta.com/docs/api/resources/oauth2.html?_ga=2.109467525.1274383715.1664388332-2117351579.1664388332) that are statements about the subject or another subject, for example name, role, or email address.
 
    Claim Name
       The name portion of a claim representation.  A Claim Name is
