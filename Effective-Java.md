@@ -167,6 +167,8 @@ Prefer to have functional interface last when method takes mixture of FI and non
 `// prefer
 public Foo parse(Locale locale, Function<Locale,Foo> fn);`
 
+Lambda expressions can use variables defined in an outer scope. We refer to these lambdas as capturing lambdas. They can capture static variables, instance variables, and local variables, but only local variables must be final or effectively final. Compiler can recognize situations where, while the final keyword isn't present, the reference isn't changing at all, meaning it's effectively final
+
 ## Optional  
 
 Simple concept - two states 
