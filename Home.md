@@ -1,5 +1,5 @@
 Welcome to the notes wiki!
 
 ## TODO
-Aspect
-Mocks
+1. Aspect
+1. Mocks
