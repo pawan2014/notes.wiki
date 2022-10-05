@@ -29,7 +29,16 @@ AMI - while instance type refers to the hardware configuration , AMI  refers to 
 you can launch new EC2 instance when there is a peek. deploy monitoring tools to automatically scale in when not enough demand. pay for resource as you use them
 
 
- 
+## Storage
+1. reliable scalable and secure place for data storage.
+1. elastic block store(persistent block -level store, like a harddrive), customer can create partitions 
+network attached to EC2 instance, replicated, 1 volume to one EC2, 1 EC2 many volume
+
+1. S3 - store data through API 
+1. S3 Glacier, Storage Gateway(connectivity to on premise data storage), 
+1. Elastic File System, 
+1. FSx- file storage widely used file system like windows file system
+
 
 
 
