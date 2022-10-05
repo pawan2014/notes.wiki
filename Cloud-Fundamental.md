@@ -7,6 +7,6 @@ On Premises IT provides Servers, Storage, Database, Application, Security etc. S
 1. cost saving - save over expense for getting infra and maintenance
 1. deployed globally - you have global reach, app deployed can be replicated across globe.
 
-AWS offer broad products globally
+AWS offer broad products globally, they are hosted multiple location called region. region are isolated. when you use resource you only see the are available in that region
 
 
