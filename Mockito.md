@@ -1,19 +1,16 @@
 ## Pass arguments to the constructor
-``class AWSService{
+`class AWSService{
  public AWSService(String url, int timeout) {
  ....
 }
-
 }
-
 @Test
     public void test() {
         AWSServicesrv= mock(AWSService.class, withSettings().useConstructor("url", 0));
         when(srv.request()).thenCallRealMethod();
-       
+    
     }
-
-``
+`
 
 ## want to call the original method when testing
 Mockito provides CALLS_REAL_METHODS. It's a way to create a partial mock object that calls real methods.
