@@ -1,6 +1,5 @@
 ## Pass arguments to the constructor
-`
-class AWSService{
+`class AWSService{
  public AWSService(String url, int timeout) {
  ....
 }
