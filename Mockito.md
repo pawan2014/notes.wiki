@@ -1,17 +1,11 @@
 ## Pass arguments to the constructor
 `
 class AWSService{
- public AWSService(String url, int timeout) {
- ....
+	 public AWSService(String url, int timeout) {
+	 ....
+	} 
 }
-}
-``
-@Test
-    public void test() {
-        AWSServicesrv= mock(AWSService.class, withSettings().useConstructor("url", 0));
-        when(srv.request()).thenCallRealMethod();
-    
-    }
+
 `
 
 ## want to call the original method when testing
