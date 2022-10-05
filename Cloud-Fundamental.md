@@ -32,9 +32,16 @@ you can launch new EC2 instance when there is a peek. deploy monitoring tools to
 ## Storage
 1. reliable scalable and secure place for data storage.
 1. elastic block store(persistent block -level store, like a harddrive), customer can create partitions 
-network attached to EC2 instance, replicated, 1 volume to one EC2, 1 EC2 many volume
+network attached to EC2 instance, replicated, 1 volume to one EC2, 1 EC2 many volume, data is retained even when EC2 is terminated, allow point in time snapshot to S3, 1 GB to 16TB
 
 1. S3 - store data through API 
+object store service
+obj can be 5TB, no limit on the storage of how many objects, high scalable with 4 9 availability,
+standard- frequently access data, replicated
+Standard - infrequent access, replicated
+infrequent access  - not replicated and single AZ storage, long term storage back copies
+S3 glacier - archive
+ 
 1. S3 Glacier, Storage Gateway(connectivity to on premise data storage), 
 1. Elastic File System, 
 1. FSx- file storage widely used file system like windows file system
