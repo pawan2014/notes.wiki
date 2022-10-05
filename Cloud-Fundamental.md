@@ -14,6 +14,35 @@ Wavelength Zone - 5g enabled
 Direct Connect Location - cloud service that link your enterprise directly to the AWS network
 Cloud Front - speed up content delivery
 
+## Services
+There are many core technologies of AWS in areas of compute, storage, database, security, management, and networking categories.
+Compute : develop, deploy, run and scale workload in cloud. EC2(resizable compute capacity), Auto scaling, Elastic load balancing, Elastic Container service, Elastic Kubernetes Service, AWS Lambda
+Elastic : ability to handle increased or decreased demand.
+Flexibility : multiple range of hardware choices and processor to pick from
+cost effective and easy to get start
+
+EC2 instance type
+5 types. general purpose, compute optimized, memory optimized, accelerated and storage optimized
+each type has different family types like GP has MAC, T, M. then each family has different generations. within each generation there are different sizes like nano, micro, small, medium, large ,  xlarge. wit each type there is a difference of CPU, memory and storage.
+
+AMI - while instance type refers to the hardware configuration , AMI  refers to the initial software configuration. before launching the instance you need to select the Source Image. multiple instance can be launched using same AMI. AMI types are linux , macOs, Windows Server etc. you can use your own image
+you can launch new EC2 instance when there is a peek. deploy monitoring tools to automatically scale in when not enough demand. pay for resource as you use them
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
