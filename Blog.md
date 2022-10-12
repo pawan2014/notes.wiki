@@ -1,0 +1,1 @@
+How to handle the exception in GraphQL
