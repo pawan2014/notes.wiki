@@ -12,9 +12,9 @@ AWS
 first 4  - Migrating workload to aws cloud
 
 ## Architecture best practices
-1. Design for failure and nothing fails
-1. storage option as per need
-1. implement elasticity
-1. design for parallel
-1. lose coupling between components
-1. security in evey layer
+1. Design for failure and nothing fails - multiple instance, AZ,
+1. storage option as per need - 
+1. implement elasticity - auto scaling, 
+1. design for parallel - scale horizontally, load balancing, right size infra
+1. lose coupling between components - 
+1. security in evey layer - data encryption, IAM least privilidge, NACk - network access control list
